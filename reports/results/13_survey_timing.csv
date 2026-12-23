@@ -1,0 +1,8 @@
+timing,surveyed_before_arrival,reviewed_orders,avg_review
+1. 1-3 days late,False,1464,3.5328
+1. 1-3 days late,True,388,2.3789
+2. 4-7 days late,False,162,3.4938
+2. 4-7 days late,True,1586,1.9637
+3. 8-14 days late,False,1,3.0000
+3. 8-14 days late,True,1445,1.6706
+4. 15+ days late,True,1335,1.7258

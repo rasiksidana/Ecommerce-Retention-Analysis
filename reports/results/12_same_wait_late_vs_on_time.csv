@@ -1,0 +1,11 @@
+wait_from_days,is_late,reviewed_orders,avg_review
+10,False,24211,4.2835
+10,True,250,3.2120
+15,False,12421,4.1736
+15,True,347,2.9020
+20,False,5889,4.0468
+20,True,846,2.9078
+25,False,2178,3.8838
+25,True,1211,2.4339
+30,False,725,3.7917
+30,True,1061,2.0542
