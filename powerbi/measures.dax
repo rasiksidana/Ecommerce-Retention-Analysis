@@ -1,0 +1,25 @@
+// Create each of these with Modeling > New measure.
+
+Orders = COUNTROWS ( fact_orders )
+
+Late Orders = CALCULATE ( [Orders], fact_orders[is_late] = 1 )
+
+Late Rate = DIVIDE ( [Late Orders], [Orders] )
+
+Order Value = SUM ( fact_orders[order_value] )
+
+Late Order Value = CALCULATE ( [Order Value], fact_orders[is_late] = 1 )
+
+Avg Review = AVERAGE ( fact_orders[review_score] )
+
+Bad Review Rate =
+DIVIDE (
+    CALCULATE ( [Orders], fact_orders[review_score] <= 2, NOT ISBLANK ( fact_orders[review_score] ) ),
+    CALCULATE ( [Orders], NOT ISBLANK ( fact_orders[review_score] ) )
+)
+
+First-Time Customers = COUNTROWS ( fact_first_orders )
+
+Customers Who Came Back = SUM ( fact_first_orders[came_back] )
+
+Repeat Rate 180d = DIVIDE ( [Customers Who Came Back], [First-Time Customers] )
