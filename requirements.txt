@@ -1,0 +1,7 @@
+duckdb==2.0.1
+matplotlib==3.11.2
+numpy
+pandas
+pytest
+reportlab
+statsmodels==0.15.0

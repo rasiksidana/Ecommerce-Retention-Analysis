@@ -1,0 +1,6 @@
+data/raw
+data/*.duckdb*
+powerbi/data/
+__pycache__/
+.pytest_cache/
+.venv/
